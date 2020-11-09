@@ -1,3 +1,8 @@
+# TL;DR
+
+- `pip install` on non-x86_64 often requires compilation which takes minutes
+- upstream bugs might necessitate you to manually install dependencies first
+
 # System
 
 specs for **bu-21-9**
